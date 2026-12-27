@@ -1,0 +1,47 @@
+<UserControl x:Class="LsTranslate.App.ChatCard" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" Margin="0,0,0,7">
+ <UserControl.Resources>
+  <Style x:Key="SelectableBody" TargetType="RichTextBox">
+   <Setter Property="IsReadOnly" Value="True"/>
+   <Setter Property="IsDocumentEnabled" Value="False"/>
+   <Setter Property="Background" Value="Transparent"/>
+   <Setter Property="BorderThickness" Value="0"/>
+   <Setter Property="Padding" Value="0"/>
+   <Setter Property="HorizontalScrollBarVisibility" Value="Disabled"/>
+   <Setter Property="VerticalScrollBarVisibility" Value="Disabled"/>
+  </Style>
+ </UserControl.Resources>
+ <Grid SizeChanged="ResizeFrame">
+  <Canvas IsHitTestVisible="False">
+   <Path x:Name="FrameBase" Fill="{DynamicResource PanelFill}"/>
+   <Path x:Name="TextureLayer"/>
+   <Path x:Name="SelfTint" Fill="#3216BED2" Visibility="Collapsed"/>
+   <Path x:Name="Frame" Stroke="{DynamicResource Neon}"/>
+  </Canvas>
+  <Rectangle IsHitTestVisible="False" x:Name="Bar" Width="3" Margin="0,0,0,14" HorizontalAlignment="Left" Fill="{DynamicResource Neon}">
+   <Rectangle.Effect><DropShadowEffect x:Name="Glow" ShadowDepth="0" BlurRadius="7" Color="#2bff88"/></Rectangle.Effect>
+  </Rectangle>
+  <StackPanel Margin="14,8,13,9">
+   <Grid x:Name="MentionTag" HorizontalAlignment="Left" Margin="0,0,0,4" Visibility="Collapsed">
+    <Canvas IsHitTestVisible="False"><Path Data="M0,16 L6,0 200,0 194,16 Z" Stretch="Fill" Fill="{DynamicResource Yellow}" Width="{Binding ActualWidth, RelativeSource={RelativeSource AncestorType={x:Type Canvas}}}" Height="{Binding ActualHeight, RelativeSource={RelativeSource AncestorType={x:Type Canvas}}}"/></Canvas>
+    <TextBlock TextWrapping="Wrap" x:Name="Incoming" Foreground="#111" Margin="9,1" FontFamily="Consolas" FontWeight="Bold" FontSize="11.5"/>
+   </Grid>
+   <DockPanel Margin="0,0,0,3">
+    <TextBlock DockPanel.Dock="Right" x:Name="Time" MaxWidth="195" TextWrapping="Wrap" Foreground="{DynamicResource Muted}" FontFamily="Consolas" FontSize="11.5" Margin="9,0" VerticalAlignment="Center"/>
+    <TextBlock TextWrapping="Wrap" x:Name="Speaker" Foreground="{DynamicResource SpeakerInk}" FontWeight="Bold" FontSize="15.5"/>
+   </DockPanel>
+   <Rectangle Height="1" Opacity=".32" Fill="{DynamicResource Neon}" Margin="0,0,0,4" IsHitTestVisible="False"/>
+   <RichTextBox x:Name="Original" Style="{StaticResource SelectableBody}" Foreground="{DynamicResource Muted}" FontSize="12.5"
+                AutomationProperties.Name="原文">
+    <FlowDocument PagePadding="0"><Paragraph Margin="0"/></FlowDocument>
+   </RichTextBox>
+   <RichTextBox x:Name="Japanese" Style="{StaticResource SelectableBody}" Foreground="White" FontWeight="ExtraBold" Visibility="Collapsed"
+                AutomationProperties.Name="訳文">
+    <FlowDocument PagePadding="0"><Paragraph Margin="0"/></FlowDocument>
+   </RichTextBox>
+   <StackPanel Orientation="Horizontal" TextElement.FontFamily="Consolas" TextElement.FontSize="14" TextElement.Foreground="{DynamicResource Neon}">
+    <TextBlock x:Name="Pending" Margin="0,2,0,0" Text="TRANSLATING "/>
+    <TextBlock x:Name="CursorBlock" Margin="0,2,0,0" Text="▌"/>
+   </StackPanel>
+  </StackPanel>
+ </Grid>
+</UserControl>

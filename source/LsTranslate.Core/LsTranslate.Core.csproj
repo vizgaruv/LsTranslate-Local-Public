@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <EmbeddedResource Include="jobs-base.json" />
+    <EmbeddedResource Include="local-dependencies.json" LogicalName="LsTranslate.Core.local-dependencies.json" />
+    <EmbeddedResource Include="party.json" />
+
+    <Reference Include="System.Security.Cryptography.ProtectedData" HintPath="$(MSBuildBinPath)/System.Security.Cryptography.ProtectedData.dll" Private="false" />
+  </ItemGroup>
+</Project>

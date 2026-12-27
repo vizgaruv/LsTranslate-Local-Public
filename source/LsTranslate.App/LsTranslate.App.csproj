@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <UseWPF>true</UseWPF>
+    <AssemblyName>LsTranslate-Local</AssemblyName>
+    <Version>0.2.4</Version>
+
+  </PropertyGroup>
+  <ItemGroup>
+    <Resource Include="Assets/*.png" />
+    <ProjectReference Include="../LsTranslate.Core/LsTranslate.Core.csproj" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,4 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><Version>0.2.4</Version><OutputType>Exe</OutputType><AssemblyName>LsTranslate-Local-Replay</AssemblyName></PropertyGroup>
+  <ItemGroup><ProjectReference Include="../LsTranslate.Core/LsTranslate.Core.csproj" /></ItemGroup>
+</Project>

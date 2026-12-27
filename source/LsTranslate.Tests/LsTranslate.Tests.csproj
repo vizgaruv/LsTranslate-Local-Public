@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <IsTestProject>false</IsTestProject>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../LsTranslate.Core/LsTranslate.Core.csproj" />
+  </ItemGroup>
+  <Target Name="RunOfflineTests" AfterTargets="VSTest" DependsOnTargets="Build">
+    <Exec Command="&quot;$(NetCoreRoot)dotnet$(ExeExtension)&quot; &quot;$(TargetPath)&quot;" />
+  </Target>
+</Project>

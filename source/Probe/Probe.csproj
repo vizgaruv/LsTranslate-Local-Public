@@ -1,0 +1,1 @@
+<Project Sdk="Microsoft.NET.Sdk"><PropertyGroup><OutputType>Exe</OutputType></PropertyGroup><ItemGroup><ProjectReference Include="../LsTranslate.Core/LsTranslate.Core.csproj"/></ItemGroup><ItemGroup><Compile Include="../LsTranslate.App/DiagnosticLog.cs" Link="DiagnosticLog.cs"/></ItemGroup></Project>

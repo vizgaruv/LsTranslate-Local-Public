@@ -1,0 +1,16 @@
+v0.2.4 内蔵資産台帳
+SHA256 は同梱画像と生成元4枚との一致を確認。
+
+01-Obsidian-Cyan.png／2172×724／2026-12-25 生成、本人が同梱希望
+f87c6c8adf087d28f1f8bdbf49d67108e61577a014a31cc8bd22efc7afbdba81
+02-Amber-Industrial.png／2172×724／2026-12-25 生成、本人が同梱希望
+b3616589acb159bd5f495f649b0756c1d4e1cdeaad9166dac0a64aada47b8f31
+03-Red-Alert.png／2172×724／2026-12-25 生成、本人が同梱希望
+fc84328f4dad46f67d8d76b1ddbd3a58f97367a2d36cc09430cfa7a21410fd58
+grunge.png／2172×724／2026-12-23 生成、v4.5で採用
+82445c6b5523a1180aba03975f31f20c2772ca91b6c22202d2b8e8ffca827873
+
+本版の公開候補辞書は全ジョブ22名称、募集用略称13、場所・アイテム・クエスト等6、攻略語・語形12の計53語。レベル付き職略称は別規則。公式英日職名と一般的表記、合成受入例に基づく個別選定です。旧私用辞書、利用者のログや辞書は含めていません。個別台帳 dictionary-origin.tsv を参照。固有名称は各権利者に帰属し、他PCでの訳品質は未確認です。
+背景は全4枚、生成元とSHA256一致確認。抽象的な背景テクスチャで、ゲームの画像やロゴは使用していません。利用条件はLICENSE-SCOPE.txtを参照。
+https://www.playonline.com/ff11us/intro/about/job01.html
+https://www.playonline.com/ff11/intro/about/job01.html

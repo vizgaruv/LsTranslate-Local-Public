@@ -1,0 +1,29 @@
+<Application x:Class="LsTranslate.App.App" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+ <Application.Resources>
+  <LinearGradientBrush x:Key="AlertFill" StartPoint="0,0" EndPoint="0,1">
+   <GradientStop Color="#171204" Offset="0"/><GradientStop Color="#100d02" Offset="1"/>
+  </LinearGradientBrush>
+  <Style TargetType="Button">
+   <Setter Property="FontFamily" Value="Consolas, Yu Gothic UI"/>
+   <Setter Property="Foreground" Value="{DynamicResource Ink}"/>
+   <Setter Property="Background" Value="{DynamicResource ButtonFill}"/>
+   <Setter Property="BorderBrush" Value="{DynamicResource Neon}"/>
+   <Setter Property="Padding" Value="10,4"/>
+   <Setter Property="Cursor" Value="Hand"/>
+   <Setter Property="Template">
+    <Setter.Value>
+     <ControlTemplate TargetType="Button">
+      <Grid Background="Transparent">
+       <Canvas IsHitTestVisible="False"><Path Data="M0,6 L7,0 120,0 120,24 113,30 0,30 Z" Stretch="Fill" Stroke="{TemplateBinding BorderBrush}" Fill="{TemplateBinding Background}" Width="{Binding ActualWidth, RelativeSource={RelativeSource AncestorType={x:Type Canvas}}}" Height="{Binding ActualHeight, RelativeSource={RelativeSource AncestorType={x:Type Canvas}}}"/></Canvas>
+       <Viewbox StretchDirection="DownOnly" Margin="{TemplateBinding Padding}"><ContentPresenter/></Viewbox>
+      </Grid>
+      <ControlTemplate.Triggers>
+       <Trigger Property="IsEnabled" Value="False"><Setter Property="Opacity" Value="0.48"/></Trigger>
+       <Trigger Property="IsMouseOver" Value="True"><Setter Property="Opacity" Value="0.75"/></Trigger>
+      </ControlTemplate.Triggers>
+     </ControlTemplate>
+    </Setter.Value>
+   </Setter>
+  </Style>
+ </Application.Resources>
+</Application>

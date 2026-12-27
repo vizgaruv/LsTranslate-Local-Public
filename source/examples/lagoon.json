@@ -1,0 +1,16 @@
+{
+  "id": "lagoon",
+  "name": "ラグーン",
+  "Ground": "#031218",
+  "PanelFill": "#0A2228",
+  "Neon": "#3CE7D1",
+  "Heading": "#ABFFF1",
+  "ButtonFill": "#FFCE65",
+  "Ink": "#15201A",
+  "Usage": "#FFAB72",
+  "SpeakerInk": "#6BEAFF",
+  "Muted": "#C0D7D9",
+  "Token": "#ADFF66",
+  "Yellow": "#FFBC52",
+  "Signal": "#86FFDF"
+}
